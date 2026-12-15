@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONE REP MAX | Strength & Conditioning</title>
+<meta name="description" content="Explore strength training, muscle building and personal coaching at One Rep Max. Estimate your one-rep max and find your training focus.">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+<script type="module" src="model.js"></script>
+</head>
+<body id="home">
+<header>
+<a href="#home" class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>ONE REP&nbsp;<em>MAX</em></a>
+<nav id="nav"><a href="#home">Home</a><a href="#programs">Programs</a><a href="#calculator">1RM Calculator</a><a href="#faq">FAQ</a></nav>
+<button class="start" data-contact>Enquire now</button>
+<button class="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button>
+</header>
+<main>
+<section class="hero">
+<div class="intro">
+<div class="label">Strength &amp; Conditioning Gym</div>
+<h1>ONE REP<br><em>MAX.</em></h1>
+<p>Build strength, master your lifts, and push past your personal best with training built around you.</p>
+<div class="actions"><button data-start>Start training</button><a class="outline" href="#programs">Explore programs</a></div>
+</div>
+</section>
+<div class="band" aria-hidden="true"><div>Strength training <b>✳</b> Powerlifting <b>✳</b> Conditioning <b>✳</b> Personal training <b>✳</b> Hypertrophy <b>✳</b></div></div>
+<section id="programs" class="block">
+<div class="label">Our programs</div>
+<h2>Choose your <em>focus</em></h2>
+<div class="cards">
+<button class="card"><span>Strength training</span></button>
+<button class="card"><span>Muscle building</span></button>
+<button class="card"><span>Personal training</span></button>
+</div>
+</section>
+<section id="calculator" class="block split">
+<div><div class="label">Training tools</div><h2>Find your <em>1RM</em></h2>
+<p>Enter the weight and reps from a challenging set to estimate your maximum for one rep.</p><figure><canvas id="dumbbell" tabindex="0" aria-label="3D dumbbell. Drag or use arrow keys to rotate."></canvas><figcaption>Drag to rotate</figcaption></figure></div>
+<form id="calc">
+<label>Weight <select aria-label="Weight unit" id="unit"><option>kg</option><option>lb</option></select><input aria-label="Weight" type="number" min="0.01" step="any" required value="80" id="weight"></label>
+<label>Reps (1–10)<input type="number" min="1" max="10" required value="5" id="reps"></label>
+<output aria-live="polite"></output>
+</form>
+</section>
+<section id="faq" class="block split"><div><div class="label">FAQ</div><h2>Gym <em>questions</em></h2></div>
+<div>
+<details><summary>Where should I start as a beginner?</summary><p>Choose personal training for individual guidance on your first lifts. If you already know the basics, choose a program based on whether you want to lift more weight or build muscle.</p></details>
+<details><summary>What should I bring to my first workout?</summary><p>Pack comfortable training clothes, clean shoes, a towel and a water bottle. Bring your training log if you already track your lifts.</p></details>
+<details><summary>How does the 1RM calculator work?</summary><p>For two to ten reps, the Epley formula multiplies the weight by one plus the number of reps divided by 30. For one rep, it returns the weight you lifted. Use the estimate to track progress over time.</p></details>
+</div></section>
+<section class="block split" id="contact">
+<div><div class="label">Contact One Rep Max</div>
+<h2>Get in <em>touch</em></h2>
+<p>Ask about memberships, training or a gym visit. Leave your phone number or email so the team can get back to you.</p>
+<address></address>
+</div>
+<form id="enquiry">
+<label>Your name<input required name="name" autocomplete="name" maxlength="90"></label>
+<label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="22" pattern="[+0-9 \(\)\-]{7,22}"></label>
+<label class="wide">Email address<input type="email" name="email" autocomplete="email" maxlength="200"></label>
+<label class="wide">Your enquiry<textarea name="message" rows="4" required maxlength="1500" placeholder="How can we help?"></textarea></label>
+<button class="wide">Send enquiry</button>
+<div class="wide" role="status" id="status"></div>
+</form></section>
+</main>
+<footer><a href="#home" class="brand">ONE REP&nbsp;<em>MAX</em></a><a href="#home">Back to top</a></footer>
+<dialog aria-labelledby="title"><button id="close" aria-label="Close">×</button><div class="label">One Rep Max</div><h2 id="title"></h2><div id="content"></div></dialog>
+</body>
+</html>
